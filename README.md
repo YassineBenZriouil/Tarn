@@ -4,6 +4,7 @@
 # Tarn
 
 **Live video wallpapers for macOS that use very little memory.**
+
 </div>
 
 - Plays any video on your desktop, on a loop and without sound, on every display and Space.
@@ -23,4 +24,4 @@ INSTALL=0 ./scripts/build.sh  # only builds build/Tarn.app
 
 ## License
 
-MIT. Portions derive from LiveWall, © 2026 Aissam Irhir. See [LICENSE](LICENSE).
+MIT. Portions derive from LiveWall, © 2026 Yassine ben zriouil. See [LICENSE](LICENSE).
