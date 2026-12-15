@@ -1,0 +1,48 @@
+== k30
+   1.0 s  show
+  30.0 s  frames 900 dropped 0 corrupted 0 | decoded 900 queued 4 seams 2 (0 late) restarts 0 running
+   [   30s] total  104.5MB | app   19.4MB | dec   85.1MB
+  60.0 s  frames 1800 dropped 0 corrupted 0 | decoded 1800 queued 4 seams 4 (0 late) restarts 0 running
+   [   60s] total  106.1MB | app   21.4MB cpu  5.57% wk  73.2 | dec   84.7MB cpu  5.67% wk   4.4
+  90.0 s  frames 2700 dropped 0 corrupted 0 | decoded 2700 queued 4 seams 7 (0 late) restarts 0 running
+   [   90s] total  106.7MB | app   20.7MB cpu  5.47% wk  73.2 | dec   86.0MB cpu  5.52% wk   4.4
+ 120.0 s  frames 3600 dropped 0 corrupted 0 | decoded 3600 queued 4 seams 9 (0 late) restarts 0 running
+   [  120s] total  106.2MB | app   21.4MB cpu  5.73% wk  72.7 | dec   84.8MB cpu  5.83% wk   4.4
+ 150.0 s  frames 4500 dropped 0 corrupted 0 | decoded 4500 queued 4 seams 12 (0 late) restarts 0 running
+   [  150s] total  107.0MB | app   20.7MB cpu  5.66% wk  73.0 | dec   86.2MB cpu  5.79% wk   4.5
+ 180.0 s  frames 5400 dropped 0 corrupted 0 | decoded 5400 queued 4 seams 14 (0 late) restarts 0 running
+   [  180s] total  108.2MB | app   21.4MB cpu  5.48% wk  73.1 | dec   86.7MB cpu  5.62% wk   4.4
+ 210.0 s  frames 6300 dropped 0 corrupted 0 | decoded 6300 queued 4 seams 17 (0 late) restarts 0 running
+   [  210s] total  107.2MB | app   20.8MB cpu  5.48% wk  73.4 | dec   86.4MB cpu  5.67% wk   4.5
+ 240.0 s  frames 7200 dropped 0 corrupted 0 | decoded 7200 queued 4 seams 19 (0 late) restarts 0 running
+   [  240s] total  106.7MB | app   21.5MB cpu  5.59% wk  72.9 | dec   85.2MB cpu  5.75% wk   4.2
+ 270.0 s  frames 8100 dropped 0 corrupted 0 | decoded 8100 queued 4 seams 22 (0 late) restarts 0 running
+   [  270s] total  103.3MB | app   18.8MB cpu  5.53% wk  72.9 | dec   84.5MB cpu  5.70% wk   4.4
+ 300.0 s  frames 9000 dropped 0 corrupted 0 | decoded 9000 queued 4 seams 24 (0 late) restarts 0 running
+   [  301s] total  105.0MB | app   19.9MB cpu  5.58% wk  73.4 | dec   85.1MB cpu  5.74% wk   4.2
+ 330.0 s  frames 9900 dropped 0 corrupted 0 | decoded 9900 queued 4 seams 27 (0 late) restarts 0 running
+   [  331s] total  104.6MB | app   20.1MB cpu  5.47% wk  72.9 | dec   84.5MB cpu  5.62% wk   4.2
+== k60
+   1.0 s  show
+  30.0 s  frames 1796 dropped 0 corrupted 0 | decoded 1796 queued 3 seams 2 (0 late) restarts 0 running
+   [   30s] total  109.7MB | app   22.0MB | dec   87.7MB
+  60.0 s  frames 3596 dropped 0 corrupted 0 | decoded 3596 queued 3 seams 4 (0 late) restarts 0 running
+   [   60s] total  115.6MB | app   28.0MB cpu  8.41% wk 119.3 | dec   87.6MB cpu  8.63% wk   4.8
+  90.0 s  frames 5396 dropped 0 corrupted 0 | decoded 5396 queued 3 seams 7 (0 late) restarts 0 running
+   [   90s] total  112.5MB | app   24.0MB cpu  9.51% wk 119.3 | dec   88.5MB cpu  9.91% wk   4.6
+ 120.0 s  frames 7196 dropped 0 corrupted 0 | decoded 7196 queued 3 seams 9 (0 late) restarts 0 running
+   [  120s] total  116.2MB | app   27.9MB cpu  9.08% wk 119.5 | dec   88.3MB cpu  9.41% wk   4.6
+ 150.0 s  frames 8996 dropped 0 corrupted 0 | decoded 8996 queued 3 seams 12 (0 late) restarts 0 running
+   [  150s] total  110.8MB | app   22.0MB cpu  8.85% wk 119.9 | dec   88.8MB cpu  9.28% wk   4.6
+ 180.0 s  frames 10796 dropped 0 corrupted 0 | decoded 10796 queued 3 seams 14 (0 late) restarts 0 running
+   [  180s] total  116.1MB | app   27.9MB cpu  9.47% wk 119.5 | dec   88.3MB cpu  9.77% wk   4.7
+ 210.0 s  frames 12596 dropped 0 corrupted 0 | decoded 12596 queued 3 seams 17 (0 late) restarts 0 running
+   [  210s] total  111.0MB | app   22.1MB cpu  9.52% wk 119.0 | dec   88.9MB cpu  9.91% wk   4.6
+ 240.0 s  frames 14396 dropped 0 corrupted 0 | decoded 14396 queued 3 seams 19 (0 late) restarts 0 running
+   [  240s] total  116.1MB | app   27.8MB cpu  8.81% wk 119.4 | dec   88.3MB cpu  9.06% wk   4.6
+ 270.0 s  frames 16196 dropped 0 corrupted 0 | decoded 16196 queued 3 seams 22 (0 late) restarts 0 running
+   [  270s] total  110.9MB | app   22.0MB cpu  8.72% wk 120.1 | dec   88.9MB cpu  9.02% wk   4.5
+ 300.0 s  frames 17996 dropped 0 corrupted 0 | decoded 17996 queued 3 seams 24 (0 late) restarts 0 running
+   [  300s] total  112.3MB | app   25.8MB cpu  8.75% wk 120.1 | dec   86.5MB cpu  9.02% wk   4.7
+ 330.0 s  frames 19796 dropped 6 corrupted 0 | decoded 19796 queued 3 seams 27 (0 late) restarts 0 running
+   [  331s] total  114.0MB | app   24.2MB cpu  8.00% wk 118.4 | dec   89.8MB cpu  8.24% wk   4.6
