@@ -5,6 +5,8 @@
 
 **Live video wallpapers for macOS that use very little memory.**
 
+**[Website](https://ybz-tarn.vercel.app)** · [Install](#install) · [Build from source](#build-from-source) · [How it works](#how-it-works) · [License](#license)
+
 </div>
 
 <p align="center">
@@ -25,17 +27,47 @@ Needs macOS 14 or later. WebM, MKV and GIF need `ffmpeg` installed.
 
 ## Install
 
-There is no download yet, so build it from source. You need Swift (`xcode-select --install`).
+macOS 14 or later, Apple silicon and Intel. One command downloads Tarn, puts it in `~/Applications` and opens it:
+
+```bash
+curl -fL https://github.com/YassineBenZriouil/Tarn/releases/latest/download/Tarn.zip -o /tmp/Tarn.zip \
+  && mkdir -p ~/Applications && ditto -xk /tmp/Tarn.zip ~/Applications && open ~/Applications/Tarn.app
+```
+
+To check the download first, compare it with the release's checksum:
+
+```bash
+cd /tmp && curl -fLO https://github.com/YassineBenZriouil/Tarn/releases/latest/download/Tarn.zip.sha256 \
+  && shasum -a 256 -c Tarn.zip.sha256
+```
+
+Or download **[Tarn.zip](https://github.com/YassineBenZriouil/Tarn/releases/latest/download/Tarn.zip)** in your browser. Tarn is signed ad hoc and isn't notarized by Apple yet. Installed with the command above, it opens right away. From a browser download, unzip it, move it to Applications, open it once, then click **Open Anyway** in **System Settings › Privacy & Security**.
+
+Or get it from the **[website](https://ybz-tarn.vercel.app)**.
+
+Tarn lives in the menu bar: click its icon and add a video.
+
+## Build from source
+
+You need Swift (`xcode-select --install`). There are no package dependencies.
 
 ```bash
 git clone https://github.com/YassineBenZriouil/Tarn.git
 cd Tarn
-./scripts/build.sh            # builds and installs
+./scripts/build.sh            # builds, installs and opens it
 INSTALL=0 ./scripts/build.sh  # only builds build/Tarn.app
 ./scripts/test.sh
 ```
 
-It installs into `/Applications` and opens. Click the Tarn icon in the menu bar and add a video.
+`build.sh` installs into `~/Documents/App` if that folder exists, otherwise `/Applications`, quitting a running Tarn first.
+
+To make a release:
+
+```bash
+./scripts/release.sh          # dist/Tarn.zip (Apple silicon and Intel) and dist/Tarn.zip.sha256
+```
+
+Bump `CFBundleShortVersionString` and `CFBundleVersion` in `Resources/Info.plist` first, then attach both files to a GitHub release under exactly those names: the install command and the website link to them. It only builds; it never installs. With `TARN_IDENTITY` set to a Developer ID it signs for distribution, and with `TARN_NOTARY_PROFILE` too it notarizes and staples.
 
 ## How it works
 

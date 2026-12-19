@@ -41,5 +41,6 @@ Two processes, one bundle:
 swift build -c release
 ./scripts/test.sh
 ./scripts/build.sh            # build/Tarn.app, then installs to ~/Documents/App (INSTALL=0: build only)
+./scripts/release.sh          # dist/Tarn.zip (fixed name, universal, ad hoc) + .sha256; never installs
 python3 bench/measure.py <label> <settle s> <sample s> -- <command>
 ```
