@@ -24,11 +24,11 @@ struct SettingsPage: View {
                     quality
                     lockScreen
                     general
-                    KeyButton { NSWorkspace.shared.open(URL(string: "https://ybz.vercel.app")!) } label: {
+                    KeyButton { NSWorkspace.shared.open(URL(string: "https://yassine.benzriouil.com")!) } label: {
                         Text("Made by YBZ").ybzText(.caption)
                     }
                     .buttonStyle(CreditStyle())
-                    .accessibilityHint("Opens ybz.vercel.app")
+                    .accessibilityHint("Opens yassine.benzriouil.com")
                     .accessibilityAddTraits(.isLink)
                 }
                 .padding(PanelLayout.margin)

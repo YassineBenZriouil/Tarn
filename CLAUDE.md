@@ -31,7 +31,7 @@ Two processes, one bundle:
 ## Rules
 - No `@State`, `@Entry` or other macros that need Xcode: it must build with Command Line Tools. Use `ObservableObject`.
 - UI follows the YBZ Design System (`~/Documents/Pro/YBZ-Design-System/DESIGN.md`): black, white, grey; `#ff3b30` only for errors.
-- Never link to a repository from the UI. The credit links to https://ybz.vercel.app.
+- Never link to a repository from the UI. The credit links to https://yassine.benzriouil.com.
 - Never run anything that writes to macOS's wallpaper files outside tests on copies, unless the person asked.
 - Windows opened for checks never take focus or cover the person's work: use `TarnPanel --snapshot <dir>` (offscreen).
 - Commits go on `main`, one per task, with no AI attribution.

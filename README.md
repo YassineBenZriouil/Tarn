@@ -5,7 +5,7 @@
 
 **Live video wallpapers for macOS that use very little memory.**
 
-**[Website](https://ybz-tarn.vercel.app)** · [Install](#install) · [Build from source](#build-from-source) · [How it works](#how-it-works) · [License](#license)
+**[Website](https://tarn.benzriouil.com)** · [Install](#install) · [Build from source](#build-from-source) · [How it works](#how-it-works) · [License](#license)
 
 </div>
 
@@ -43,7 +43,7 @@ cd /tmp && curl -fLO https://github.com/YassineBenZriouil/Tarn/releases/latest/d
 
 Or download **[Tarn.zip](https://github.com/YassineBenZriouil/Tarn/releases/latest/download/Tarn.zip)** in your browser. Tarn is signed ad hoc and isn't notarized by Apple yet. Installed with the command above, it opens right away. From a browser download, unzip it, move it to Applications, open it once, then click **Open Anyway** in **System Settings › Privacy & Security**.
 
-Or get it from the **[website](https://ybz-tarn.vercel.app)**.
+Or get it from the **[website](https://tarn.benzriouil.com)**.
 
 Tarn lives in the menu bar: click its icon and add a video.
 
